@@ -9,9 +9,9 @@ index,name,weight,height,gender,number of classes
 8,Tariq Alvarez,109.5,183.0,Male,7
 9,Daniel Hassan,86.0,180.8,Male,5
 10,Zainab Njoroge,64.3,167.0,Female,5
-11,Maya Bennett,48.9,157.8,Female,4
+11,Maya Bennett,,157.8,Female,4
 12,Sofia Kowalski,58.9,163.7,Female,5
-13,Ethan Mensah,70.5,182.0,Male,6
+13,Ethan Mensah,,182.0,Male,6
 14,Hannah Foster,66.2,168.5,Female,5
 15,Nadia Silva,56.2,158.2,Female,5
 16,Grace Mutua,78.3,171.9,Female,5
@@ -46,6 +46,9 @@ index,name,weight,height,gender,number of classes
 45,Zoe Bautista,74.9,171.6,Female,4
 46,Sarah Mendoza,74.5,176.2,Female,4
 47,Gabriel Gitau,67.3,165.5,Male,7
+48,Faith Sato,65.7,164.4,Female,6
+49,Peter Collins,64.5,173.3,Male,6
+50,Mark Ali,78.0,178.3,Male,5
 48,Faith Sato,65.7,164.4,Female,6
 49,Peter Collins,64.5,173.3,Male,6
 50,Mark Ali,78.0,178.3,Male,5
