@@ -10,3 +10,11 @@ for i in range (1, n+1):
 	
 print(product)
 
+n = 4
+
+for k in range(1, 1+n):
+   for l in range(k):
+      print("*", end=" ")
+   print()
+
+
