@@ -18,3 +18,9 @@ for k in range(1, 1+n):
    print()
 
 
+for a in range(n, 0, -1):
+   for b in range(n-a):
+      print(" ", end=" ")
+   for b in range(2*a - 1):
+      print("*", end=" ")
+   print()
