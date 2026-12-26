@@ -9,3 +9,15 @@ while a <= n:
     a = b
     b = c
 
+#Counter
+
+n = 4356
+
+result = 0
+
+while n > 0:
+
+    n = n // 10
+    result += 1
+
+print("The number of digits are: ",result)
