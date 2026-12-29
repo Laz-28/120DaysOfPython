@@ -26,15 +26,35 @@
 #    print()
 
 
-days = {
-      "mon": "Monday",
-      "tue": "Tuesday",
-      "wed": "Wednesday",
-      "thu": "Thursday",
-      "fri": "Friday",
-      "sat": "Saturday",
-      "sun": "Sunday"
-   }
+# days = {
+#       "mon": "Monday",
+#       "tue": "Tuesday",
+#       "wed": "Wednesday",
+#       "thu": "Thursday",
+#       "fri": "Friday",
+#       "sat": "Saturday",
+#       "sun": "Sunday"
+#    }
 
-for day in days:
-    print(day, "stands for", days[day])
+# for day in days:
+#     print(day, "stands for", days[day])
+
+
+# def is_even(num):
+#     if num % 2 == 0:
+#         return True
+#     else:
+#         return False
+
+
+# print(is_even(4))
+
+
+
+def factorial(n):
+    product = 1
+    for i in range (1, n+1):
+        product = i * product
+    return product
+   
+print(factorial(9))
