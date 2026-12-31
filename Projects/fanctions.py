@@ -7,5 +7,8 @@ def count_vowels(text):
 
 print(count_vowels("Omwami"))
 
+#Palindrome checker
+def is_palindrome(word: str) -> bool:
+    return word == word[::-1]
 
-
+print(is_palindrome("racecar"))
